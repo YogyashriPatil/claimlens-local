@@ -90,14 +90,37 @@ const CASES = {
   },
   recency: {
     yes: [
-      'The latest rules are strict', 'It was announced yesterday', 'A new study was published',
-      'The war started on Monday', 'The library opened this Tuesday', 'It happened last Wednesday',
-      'The train arrives next Thursday', 'The shop closed last Friday', 'On Saturday the market opened',
-      'The bridge closed on SUNDAY'
+      'The latest rules are strict',
+      'It was announced yesterday',
+      'A new study was published',
+      'The war started on Monday',
+      'The library opened this Tuesday',
+      'It happened last Wednesday',
+      'The train arrives next Thursday',
+      'The shop closed last Friday',
+      'On Saturday the market opened',
+      'The bridge closed on SUNDAY',
+      'The bridge closed this afternoon',
+      'It was announced this morning',
+      'The event ended this evening',
+      'The shop opened a few hours ago',
+      'It happened three days ago',
+      'The train left five minutes ago',
+      'The library opened two weeks ago',
+      'The project started six months ago',
+      'The bridge opened ten years ago',
+      'The shop closed an hour ago',
+      'The event happened one year ago'
     ],
     no: [
-      'It opened in 2019', 'She bought new shoes', 'The shop is closed on Mondays',
-      'The class meets every Friday', 'The shop closed on Monday, May 4', 'The bus runs on Sunday mornings'
+      'It opened in 2019',
+      'She bought new shoes',
+      'The shop is closed on Mondays',
+      'The class meets every Friday',
+      'The shop closed on Monday, May 4',
+      'The bus runs on Sunday mornings',
+      'The morning was cold',
+      'She lived there long ago'
     ]
   },
   sensational: {
